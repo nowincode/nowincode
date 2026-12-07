@@ -2,7 +2,7 @@
 
 Inspired by a design by @tobiadonadon_ (https://x.com/tobiadonadon_/status/2124633199443595342).
 
-Piece page: https://nowincode.com/library/thrown-card-stack-with-sheets-and-undo
+Piece page: https://nowincode.com/library/thrown-card-stack-with-sheets-and-undo?utm_source=github&utm_medium=piece_readme
 
 ## React Native (Expo)
 
@@ -10,7 +10,7 @@ Entry: `06_motion_feel_deck.tsx`
 
 Install: `npx expo install @shopify/react-native-skia expo-linear-gradient react-native-gesture-handler react-native-reanimated react-native-svg`
 
-Built and tested on Expo SDK 54 (React Native 0.81, Reanimated 4.1, React Native Skia 2.2). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
+Built for Expo SDK 54 (React Native 0.81, Reanimated 4.1, React Native Skia 2.2). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
 
 ## Web
 
@@ -18,4 +18,4 @@ Open `web/06_motion_feel_deck.html` in a browser. It is a self-contained referen
 
 ## License
 
-For use in your own and client projects under the Now In Code license: https://nowincode.com/license. The ten free pieces in this repository are MIT licensed.
+For use in your own and client projects under the Now In Code license: https://nowincode.com/license?utm_source=github&utm_medium=piece_readme. The ten free pieces in this repository are MIT licensed.

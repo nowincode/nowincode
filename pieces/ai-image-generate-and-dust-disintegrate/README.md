@@ -2,7 +2,7 @@
 
 Inspired by a design by @benchodev (https://x.com/benchodev/status/2122766724835823644).
 
-Piece page: https://nowincode.com/library/ai-image-generate-and-dust-disintegrate
+Piece page: https://nowincode.com/library/ai-image-generate-and-dust-disintegrate?utm_source=github&utm_medium=piece_readme
 
 ## React Native (Expo)
 
@@ -10,7 +10,7 @@ Entry: `15_motion_dust_delete.tsx`
 
 Install: `npx expo install @shopify/react-native-skia react-native-reanimated`
 
-Built and tested on Expo SDK 54 (React Native 0.81, Reanimated 4.1, React Native Skia 2.2). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
+Built for Expo SDK 54 (React Native 0.81, Reanimated 4.1, React Native Skia 2.2). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
 
 ## Web
 
@@ -18,4 +18,4 @@ Open `web/15_motion_dust_delete.html` in a browser. It is a self-contained refer
 
 ## License
 
-For use in your own and client projects under the Now In Code license: https://nowincode.com/license. The ten free pieces in this repository are MIT licensed.
+For use in your own and client projects under the Now In Code license: https://nowincode.com/license?utm_source=github&utm_medium=piece_readme. The ten free pieces in this repository are MIT licensed.
