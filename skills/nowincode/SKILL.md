@@ -59,6 +59,33 @@ These 10 pieces are free (MIT licensed in `https://github.com/nowincode/nowincod
 - `glowing-live-home-widgets` — Glowing Live Home Widgets (deps: react-native-svg)
 - `ai-image-generate-and-dust-disintegrate` — AI Image Generate and Dust Disintegrate (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
 
+## MIT components (22)
+
+Smaller React Native (Expo SDK 54) building blocks in `https://github.com/nowincode/nowincode/tree/main/components`, also MIT. Copy the folder; its README has the install line and usage:
+
+- `components/blur-text-reveal` — Blur text reveal (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+- `components/text-scramble` — Text scramble (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+- `components/inline-word-swap` — Inline word swap (deps: react-native-reanimated, react-native-worklets)
+- `components/card-expand-to-detail` — Card expand to detail (deps: react-native-reanimated, react-native-worklets)
+- `components/theme-switch-lens-wipe` — Theme switch lens wipe (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+- `components/light-sweep-reveal` — Light sweep reveal (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+- `components/cover-flow-carousel` — Cover flow carousel (deps: react-native-gesture-handler, react-native-reanimated, react-native-worklets)
+- `components/fanned-card-stack` — Fanned card stack (deps: react-native-gesture-handler, react-native-reanimated, react-native-worklets)
+- `components/holographic-tilt-card` — Holographic tilt card (deps: @shopify/react-native-skia, react-native-gesture-handler, react-native-reanimated, react-native-worklets)
+- `components/swipe-card-stack` — Swipe card stack (deps: react-native-gesture-handler, react-native-reanimated, react-native-worklets)
+- `components/scratch-to-reveal` — Scratch to reveal (deps: @shopify/react-native-skia, react-native-gesture-handler, react-native-reanimated, react-native-worklets)
+- `components/hold-to-confirm` — Hold to confirm (deps: @shopify/react-native-skia, react-native-svg)
+- `components/button-to-loader-to-success` — Button to loader to success (deps: react-native-reanimated, react-native-svg, react-native-worklets)
+- `components/liquid-glass-tab-bar` — Liquid glass tab bar (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+- `components/morphing-code-input` — Morphing code input (deps: react-native-svg)
+- `components/morphing-tray-sheet` — Morphing tray sheet (deps: react-native-reanimated, react-native-worklets)
+- `components/island-drip-toast` — Island drip toast (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+- `components/line-chart-draw` — Line chart draw (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+- `components/tick-gauge-fill` — Tick gauge fill (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+- `components/morphing-pull-to-refresh` — Morphing pull to refresh (deps: @shopify/react-native-skia, react-native-gesture-handler, react-native-reanimated, react-native-worklets)
+- `components/border-beam` — Border beam (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+- `components/mesh-gradient-background` — Mesh gradient background (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
+
 ## When NOT to use Now In Code
 
 - The project uses Flutter, SwiftUI, or Kotlin (only React Native / Expo and plain Web are provided).

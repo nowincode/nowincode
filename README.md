@@ -3,7 +3,7 @@
 **The newest UI from the internet, rebuilt as real source code your coding agent can use.**
 
 Trending designs from X and Dribbble, rebuilt as working code in two matched versions: **React Native (Expo)** and **plain web** (HTML, CSS, JS).
-This repository holds the full source of **10 MIT-licensed pieces** and a skill for Claude Code, Cursor and Codex. The [full library](https://nowincode.com/library?utm_source=github&utm_medium=readme) has 366 pieces, each with a live preview, and new pieces every week.
+This repository holds the full source of **10 MIT-licensed pieces**, **22 MIT-licensed [React Native components](#22-mit-components)** and a skill for Claude Code, Cursor and Codex. The [full library](https://nowincode.com/library?utm_source=github&utm_medium=readme) has 366 pieces, each with a live preview, and new pieces every week.
 
 <table>
 <tr>
@@ -152,6 +152,57 @@ They work well together. More detail on [nowincode.com/compare](https://nowincod
 
 Each folder contains `rn/` (React Native, Expo SDK 54, TypeScript), `web/` (self-contained HTML, CSS and JS) and a README.
 
+## 22 MIT components
+
+Smaller building blocks from the [components section](https://nowincode.com/components?utm_source=github&utm_medium=readme) of the site: text effects, transitions, card stacks, buttons, sheets, charts and backgrounds.
+Each one is a React Native (Expo SDK 54) component in TypeScript plus a `*-core.js` file with its timing and motion constants. Copy the folder from `components/<id>/` into your project; its README has the install line and a usage example.
+
+<table>
+<tr>
+<td width="25%" valign="top" align="center">
+  <a href="components/blur-text-reveal"><img src="previews/components/blur-text-reveal.gif" alt="Blur text reveal" width="180" /></a><br />
+  <sub><a href="components/blur-text-reveal">Blur text reveal</a></sub>
+</td>
+<td width="25%" valign="top" align="center">
+  <a href="components/card-expand-to-detail"><img src="previews/components/card-expand-to-detail.gif" alt="Card expand to detail" width="180" /></a><br />
+  <sub><a href="components/card-expand-to-detail">Card expand to detail</a></sub>
+</td>
+<td width="25%" valign="top" align="center">
+  <a href="components/cover-flow-carousel"><img src="previews/components/cover-flow-carousel.gif" alt="Cover flow carousel" width="180" /></a><br />
+  <sub><a href="components/cover-flow-carousel">Cover flow carousel</a></sub>
+</td>
+<td width="25%" valign="top" align="center">
+  <a href="components/scratch-to-reveal"><img src="previews/components/scratch-to-reveal.gif" alt="Scratch to reveal" width="180" /></a><br />
+  <sub><a href="components/scratch-to-reveal">Scratch to reveal</a></sub>
+</td>
+</tr>
+</table>
+
+| Component | Category | What it does | Uses |
+|---|---|---|---|
+| [Blur text reveal](components/blur-text-reveal) | Text | A headline that arrives word by word, rising out of a blur. | Reanimated, Skia |
+| [Text scramble](components/text-scramble) | Text | Text that re-rolls letter by letter into the new string. | Reanimated, Skia |
+| [Inline word swap](components/inline-word-swap) | Text | One word in a sentence swaps in place, thumbnail and all. | Reanimated |
+| [Card expand to detail](components/card-expand-to-detail) | Transitions | A card lifts out of the list and grows into the detail screen. | Reanimated |
+| [Theme switch lens wipe](components/theme-switch-lens-wipe) | Transitions | A light and dark switch revealed by a lens sweeping up the screen. | Reanimated, Skia |
+| [Light sweep reveal](components/light-sweep-reveal) | Transitions | A band of light sweeps down a card and leaves the next image behind. | Reanimated, Skia |
+| [Cover flow carousel](components/cover-flow-carousel) | Cards & carousels | An endless carousel where each card turns in its own 3D space. | Reanimated, Gesture Handler |
+| [Fanned card stack](components/fanned-card-stack) | Cards & carousels | A fanned picker that springs the next card to the front. | Reanimated, Gesture Handler |
+| [Holographic tilt card](components/holographic-tilt-card) | Cards & carousels | A card that tilts toward your finger with a holographic foil. | Reanimated, Gesture Handler, Skia |
+| [Swipe card stack](components/swipe-card-stack) | Cards & carousels | A peeking stack you swipe left or right, cards return to the back. | Reanimated, Gesture Handler |
+| [Scratch to reveal](components/scratch-to-reveal) | Gestures | Scratch a foil layer off with your finger to uncover the prize. | Reanimated, Gesture Handler, Skia |
+| [Hold to confirm](components/hold-to-confirm) | Buttons & controls | Press and hold: light fills the button, then it confirms. | Skia, SVG |
+| [Button to loader to success](components/button-to-loader-to-success) | Buttons & controls | A button that turns into a progress ring, then a check. | Reanimated, SVG |
+| [Liquid glass tab bar](components/liquid-glass-tab-bar) | Buttons & controls | A floating tab bar whose selection turns into a moving glass lens. | Reanimated, Skia |
+| [Morphing code input](components/morphing-code-input) | Buttons & controls | One pill that handles the whole one-time code flow. | SVG |
+| [Morphing tray sheet](components/morphing-tray-sheet) | Sheets & toasts | A floating bottom tray that morphs its height between pages. | Reanimated |
+| [Island drip toast](components/island-drip-toast) | Sheets & toasts | A toast that drips out of a capsule at the top of the screen. | Reanimated, Skia |
+| [Line chart draw](components/line-chart-draw) | Charts & progress | A two-line chart that draws itself in, with a dot riding the line. | Reanimated, Skia |
+| [Tick gauge fill](components/tick-gauge-fill) | Charts & progress | A half ring of ticks that lights up to a value as the number counts. | Reanimated, Skia |
+| [Morphing pull to refresh](components/morphing-pull-to-refresh) | Loading & status | Pull to refresh with a ring that morphs, spins and ends in a tick. | Reanimated, Gesture Handler, Skia |
+| [Border beam](components/border-beam) | Effects | A beam of light traces the card outline, then the content appears. | Reanimated, Skia |
+| [Mesh gradient background](components/mesh-gradient-background) | Effects | A slowly flowing four-colour gradient with paper grain. | Reanimated, Skia |
+
 ## Stack
 
 - **React Native**: written for **Expo SDK 54** in TypeScript, using `react-native-reanimated`, `@shopify/react-native-skia` and `react-native-gesture-handler` where a piece needs them. Every piece is plain source copied into your repo, not a runtime library.
@@ -184,4 +235,4 @@ Every piece is inspired by a design shared publicly by its author, credited abov
 
 ## License
 
-MIT for everything in this repository. See [LICENSE](LICENSE). Bundled fonts keep their own open licenses (SIL OFL).
+MIT for everything in this repository, the 10 pieces in `pieces/` and the 22 components in `components/` alike. See [LICENSE](LICENSE). Bundled fonts keep their own open licenses (SIL OFL).
