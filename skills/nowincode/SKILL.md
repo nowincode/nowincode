@@ -42,7 +42,7 @@ After `npx nowincode add <slug>` finishes, run the `npx expo install ...` comman
 
 - Each piece is standalone source you own (not a runtime package).
 - Check the named timing, spring, and color constants at the top of the file before editing motion or theme tokens.
-- Pieces are developed and tested against **Expo SDK 54**; check the piece's dependency list if the project uses a newer SDK.
+- Pieces are written for **Expo SDK 54**; check the piece's dependency list if the project uses a newer SDK.
 
 ## Free MIT pieces (10)
 
@@ -53,11 +53,11 @@ These 10 pieces are free (MIT licensed in `https://github.com/nowincode/nowincod
 - `morphing-verification-code-input` — Morphing Verification Code Input (deps: expo-blur, react-native-svg)
 - `morphing-toolbar-plus-quick-menu` — Morphing Toolbar Plus Quick Menu (deps: @shopify/react-native-skia)
 - `checkbox-spike-strikethrough-todo` — Checkbox Spike Strikethrough Todo (deps: expo-blur, react-native-svg)
-- `draggable-tick-arc-score-gauge` — Draggable Tick Arc Score Gauge (deps: react-native-svg)
+- `draggable-tick-arc-score-gauge` — Draggable Tick Arc Score Gauge (deps: expo-font, react-native-svg)
 - `check-off-task-reorder-list` — Check-Off Task Reorder List (deps: react-native-svg)
-- `thrown-card-stack-with-sheets-and-undo` — Thrown Card Stack with Sheets and Undo (deps: @shopify/react-native-skia, expo-linear-gradient, react-native-gesture-handler, react-native-reanimated, react-native-svg)
+- `thrown-card-stack-with-sheets-and-undo` — Thrown Card Stack with Sheets and Undo (deps: @shopify/react-native-skia, expo-linear-gradient, react-native-gesture-handler, react-native-reanimated, react-native-svg, react-native-worklets)
 - `glowing-live-home-widgets` — Glowing Live Home Widgets (deps: react-native-svg)
-- `ai-image-generate-and-dust-disintegrate` — AI Image Generate and Dust Disintegrate (deps: @shopify/react-native-skia, react-native-reanimated)
+- `ai-image-generate-and-dust-disintegrate` — AI Image Generate and Dust Disintegrate (deps: @shopify/react-native-skia, react-native-reanimated, react-native-worklets)
 
 ## When NOT to use Now In Code
 

@@ -6,11 +6,13 @@ Piece page: https://nowincode.com/library/draggable-tick-arc-score-gauge?utm_sou
 
 ## React Native (Expo)
 
-Entry: `rn/ScoreGauge.tsx`
+Entry: `rn/rn/ScoreGauge.tsx`
 
-Install: `npx expo install react-native-svg`
+Install: `npx expo install expo-font react-native-svg`
 
-Built for Expo SDK 54 (React Native 0.81, Reanimated 4.1, React Native Skia 2.2). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
+Built for Expo SDK 54 (React Native 0.81; this piece uses expo-font 14.0, react-native-svg 15.12). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
+
+The bundled fonts are loaded with `expo-font`; see the usage comment at the top of the entry file (`useFonts`).
 
 ## Web
 

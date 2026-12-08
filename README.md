@@ -1,12 +1,9 @@
 # Now In Code
 
-**The UI you saved. Now in code.**
+**The newest UI from the internet, rebuilt as real source code your coding agent can use.**
 
-[Now In Code](https://nowincode.com/?utm_source=github&utm_medium=readme) rebuilds the UI and motion designs people save on X, RedNote and Pinterest from scratch as working code in two matched versions: **React Native (Expo)** and **plain web (HTML, CSS, JS)** — built from one shared timing core so the motion matches on a phone and in a browser.
-
-This repository holds all **10 MIT-licensed free pieces** with full source and previews. The full library has **366 pieces** (new ones every Monday): [browse with live previews](https://nowincode.com/library?utm_source=github&utm_medium=readme).
-
-## Preview the 10 free pieces
+Trending designs from X and Dribbble, rebuilt as working code in two matched versions: **React Native (Expo)** and **plain web** (HTML, CSS, JS).
+This repository holds the full source of **10 MIT-licensed pieces** and a skill for Claude Code, Cursor and Codex. The [full library](https://nowincode.com/library?utm_source=github&utm_medium=readme) has 366 pieces, each with a live preview, and new pieces every week.
 
 <table>
 <tr>
@@ -81,52 +78,62 @@ This repository holds all **10 MIT-licensed free pieces** with full source and p
 </tr>
 </table>
 
-## Quick install (CLI)
+## Use it with Claude Code, Cursor or Codex
 
-Install any piece straight into your project — no runtime library dependency, you own the source files:
+**Agent skill.** Teaches your agent to search the catalog, read a piece's spec and install it:
+
+```sh
+npx skills add nowincode/nowincode
+```
+
+**CLI.** Copies a piece's source into `components/<slug>/` (add `--web` for the web version) and prints the `npx expo install` line for any extra dependencies. Nothing is added to your runtime:
 
 ```sh
 npx nowincode login
 npx nowincode add hold-to-confirm-glow-fill-button
 ```
 
-- Writes the React Native (Expo, TypeScript) files to `components/<slug>/` and prints the exact `npx expo install` command for any extra dependencies.
-- Pass `--web` to install the self-contained browser version instead.
-- Or copy any folder directly from `pieces/<slug>/` (no login needed for these 10 MIT pieces).
-
-## Use with a coding agent (Agent Skill & Remote MCP)
-
-Install the Now In Code skill for Claude Code, Cursor, Codex, Windsurf and other coding agents:
-
-```sh
-npx skills add nowincode/nowincode
-```
-
-- **Agent Skill**: teaches your agent how to search the catalog via [`llms.txt`](https://nowincode.com/llms.txt), inspect piece specs via `/library/<slug>.md`, and install pieces with `npx nowincode add <slug>`.
-- **Remote MCP**: connect MCP-compatible clients (Claude Code, Cursor, Windsurf, Codex) directly to `https://nowincode.com/mcp` — public discovery tools (`list_tags`, `search_pieces`, `get_piece`) require no login, and `get_source` is included in Pro & Lifetime with no extra MCP fee.
-- **Copyable agent prompts**: paid plans also include structured prompts alongside full source code so coding agents can adapt a piece cleanly into an existing app.
+**Remote MCP.** Point any MCP client at `https://nowincode.com/mcp`. `list_tags`, `search_pieces` and `get_piece` work without an account; `get_source` returns full source on a paid plan:
 
 ```json
 {
   "mcpServers": {
-    "nowincode": {
-      "url": "https://nowincode.com/mcp"
-    }
+    "nowincode": { "url": "https://nowincode.com/mcp" }
   }
 }
 ```
 
-## Guides & comparisons
+For the 10 pieces in this repository you can also just copy a folder from `pieces/<slug>/`, no login needed.
 
-- [Guides hub](https://nowincode.com/guides?utm_source=github&utm_medium=readme) — Expo SDK 54 bottom sheets, onboarding & paywalls, Skia shaders, tab bars, swipe card stacks, data viz, and plain Web micro-interactions
-- [Stop generic AI UI in Claude Code & Cursor](https://nowincode.com/guides/best-ui-animation-library-for-claude-code-cursor?utm_source=github&utm_medium=readme) · [Remote MCP for React Native](https://nowincode.com/guides/mcp-server-react-native-ui-components?utm_source=github&utm_medium=readme)
-- Comparisons: [vs Mobbin](https://nowincode.com/guides/now-in-code-vs-mobbin?utm_source=github&utm_medium=readme) · [vs AnimateReactNative](https://nowincode.com/guides/now-in-code-vs-animatereactnative?utm_source=github&utm_medium=readme) · [vs Make It Animated](https://nowincode.com/guides/now-in-code-vs-make-it-animated?utm_source=github&utm_medium=readme) · [vs 60fps.design](https://nowincode.com/guides/now-in-code-vs-60fps-design?utm_source=github&utm_medium=readme) · [vs 21st.dev](https://nowincode.com/guides/now-in-code-vs-21st-dev?utm_source=github&utm_medium=readme)
+## Why source code instead of a prompt
 
-## Stack & compatibility
+A prompt such as "completed tasks spring to the bottom of the list" says what happens, but drops the numbers that decide how it feels: how long each step takes, how stiff the spring is, and in what order things move.
+Your agent has to fill those in with defaults, which is why so many AI-built screens look alike.
+In a Now In Code piece they are named constants near the top of the file, so your agent reads them instead of guessing. From [Check-Off Task Reorder List](pieces/check-off-task-reorder-list):
 
-- **React Native**: built and tested against **Expo SDK 54** (TypeScript), using `react-native-reanimated`, `@shopify/react-native-skia`, and `react-native-gesture-handler` where needed. Every piece is standalone source copied into your repo — no black-box runtime library.
-- **Web**: matching self-contained HTML, CSS, and JS built from the same timing and spring constants, with live interactive browser previews on [nowincode.com](https://nowincode.com/library?utm_source=github&utm_medium=readme).
-- **6 categories (366 pieces total)**: Screens & flows · Onboarding & paywalls · UI elements · Interactions · Data viz · Effects (shaders, blur, glass & micro-interactions).
+```js
+var T = {
+  fade: 190,
+  reorder: 337,
+  spring: { w: 16.4, z: 0.75, v0: 12 },
+  shiftStagger: 33.3,
+  shiftDur: 483,
+  // ...
+};
+```
+
+The React Native and web versions read the same file, so changing one number changes the feel on both. You don't need to be a designer to use any of this: pick a piece, add it, and adjust the constants.
+
+## How it compares
+
+| | What you get | Good for |
+|---|---|---|
+| Screenshot reference libraries | Images of real app screens | Seeing how other apps solve a screen |
+| Prompt libraries | A written description to paste into your agent | Quick starting points when the exact feel doesn't matter |
+| Component libraries | A consistent kit of buttons, inputs and sheets | The foundation of an app |
+| **Now In Code** | Source code of designs trending right now, in React Native and web | The screen or interaction that should look current |
+
+They work well together. More detail on [nowincode.com/compare](https://nowincode.com/compare?utm_source=github&utm_medium=readme).
 
 ## All 10 free pieces
 
@@ -137,33 +144,43 @@ npx skills add nowincode/nowincode
 | [Morphing Verification Code Input](https://nowincode.com/library/morphing-verification-code-input?utm_source=github&utm_medium=readme) | UI elements | [source](pieces/morphing-verification-code-input) | [@sucodeee](https://x.com/sucodeee/status/2107420636113191248) | `expo-blur` `react-native-svg` |
 | [Morphing Toolbar Plus Quick Menu](https://nowincode.com/library/morphing-toolbar-plus-quick-menu?utm_source=github&utm_medium=readme) | UI elements | [source](pieces/morphing-toolbar-plus-quick-menu) | [@uiinspoo](https://x.com/uiinspoo/status/2113591752158482613) | `@shopify/react-native-skia` |
 | [Checkbox Spike Strikethrough Todo](https://nowincode.com/library/checkbox-spike-strikethrough-todo?utm_source=github&utm_medium=readme) | UI elements | [source](pieces/checkbox-spike-strikethrough-todo) | [@barret_jessy](https://x.com/barret_jessy/status/2114756442804949307) | `expo-blur` `react-native-svg` |
-| [Draggable Tick Arc Score Gauge](https://nowincode.com/library/draggable-tick-arc-score-gauge?utm_source=github&utm_medium=readme) | UI elements | [source](pieces/draggable-tick-arc-score-gauge) | [@cabralorenzo](https://x.com/cabralorenzo/status/2123723992452190252) | `react-native-svg` |
+| [Draggable Tick Arc Score Gauge](https://nowincode.com/library/draggable-tick-arc-score-gauge?utm_source=github&utm_medium=readme) | UI elements | [source](pieces/draggable-tick-arc-score-gauge) | [@cabralorenzo](https://x.com/cabralorenzo/status/2123723992452190252) | `expo-font` `react-native-svg` |
 | [Check-Off Task Reorder List](https://nowincode.com/library/check-off-task-reorder-list?utm_source=github&utm_medium=readme) | UI elements | [source](pieces/check-off-task-reorder-list) | [@marten_maxxx](https://x.com/marten_maxxx/status/2113246307557200184) | `react-native-svg` |
-| [Thrown Card Stack with Sheets and Undo](https://nowincode.com/library/thrown-card-stack-with-sheets-and-undo?utm_source=github&utm_medium=readme) | UI elements | [source](pieces/thrown-card-stack-with-sheets-and-undo) | [@tobiadonadon_](https://x.com/tobiadonadon_/status/2124633199443595342) | `@shopify/react-native-skia` `expo-linear-gradient` `react-native-gesture-handler` `react-native-reanimated` `react-native-svg` |
+| [Thrown Card Stack with Sheets and Undo](https://nowincode.com/library/thrown-card-stack-with-sheets-and-undo?utm_source=github&utm_medium=readme) | UI elements | [source](pieces/thrown-card-stack-with-sheets-and-undo) | [@tobiadonadon_](https://x.com/tobiadonadon_/status/2124633199443595342) | `@shopify/react-native-skia` `expo-linear-gradient` `react-native-gesture-handler` `react-native-reanimated` `react-native-svg` `react-native-worklets` |
 | [Glowing Live Home Widgets](https://nowincode.com/library/glowing-live-home-widgets?utm_source=github&utm_medium=readme) | UI elements | [source](pieces/glowing-live-home-widgets) | [@seanaiux](https://x.com/seanaiux/status/2114829924133728625) | `react-native-svg` |
-| [AI Image Generate and Dust Disintegrate](https://nowincode.com/library/ai-image-generate-and-dust-disintegrate?utm_source=github&utm_medium=readme) | Interactions | [source](pieces/ai-image-generate-and-dust-disintegrate) | [@benchodev](https://x.com/benchodev/status/2122766724835823644) | `@shopify/react-native-skia` `react-native-reanimated` |
+| [AI Image Generate and Dust Disintegrate](https://nowincode.com/library/ai-image-generate-and-dust-disintegrate?utm_source=github&utm_medium=readme) | Interactions | [source](pieces/ai-image-generate-and-dust-disintegrate) | [@benchodev](https://x.com/benchodev/status/2122766724835823644) | `@shopify/react-native-skia` `react-native-reanimated` `react-native-worklets` |
 
-Each folder contains `rn/` (React Native, Expo SDK 54), `web/` (self-contained HTML/CSS/JS) and a README.
+Each folder contains `rn/` (React Native, Expo SDK 54, TypeScript), `web/` (self-contained HTML, CSS and JS) and a README.
 
-## Full library (366 pieces) & pricing
+## Stack
 
-356 additional pieces are available on [nowincode.com/pricing](https://nowincode.com/pricing?utm_source=github&utm_medium=readme):
+- **React Native**: written for **Expo SDK 54** in TypeScript, using `react-native-reanimated`, `@shopify/react-native-skia` and `react-native-gesture-handler` where a piece needs them. Every piece is plain source copied into your repo, not a runtime library.
+- **Web**: self-contained HTML, CSS and JS built from the same timing and spring constants.
+- **6 categories**: Screens & flows · Onboarding & paywalls · UI elements · Interactions · Data viz · Effects.
+
+## Full library and pricing
+
+The site has 366 pieces, 81 of them free with a free account. The rest are on [nowincode.com/pricing](https://nowincode.com/pricing?utm_source=github&utm_medium=readme):
 
 | Plan | Price | What's included |
 |---|---|---|
-| **Free** | $0 | All 10 MIT-licensed pieces in this repo (RN + Web source, CLI), plus more free pieces on the site with a free account |
-| **Monthly** | $19 / month | All 366 pieces + weekly Monday drops + agent prompts + CLI & MCP, up to 10 new pieces a day |
+| **Free** | $0 | The 10 MIT pieces in this repo, plus 71 more free pieces on the site |
+| **Monthly** | $19 / month | All 366 pieces, agent prompts, CLI and MCP; up to 10 new pieces a day |
 | **Quarterly** | $45 / 3 months | Same access, up to 20 new pieces a day |
 | **Yearly** | $129 / year | Same access, up to 30 new pieces a day |
-| **Lifetime** | $249 once (~~$349~~), limited to 100 seats | One-time payment, all current and future pieces |
-| **Piece packs** | 3 for $9 · 12 for $29 · 100 for $99 | Pay once and unlock single Pro pieces for good. Pieces left never expire |
+| **Lifetime** | $249 once, limited to 100 seats | All current and future pieces, up to 30 new pieces a day |
+| **Piece packs** | 3 for $9 · 12 for $29 · 100 for $99 | Pay once and unlock single pieces; unused pieces never expire |
 
-- **Fair licensing**: cancel anytime — every piece you have downloaded stays yours to keep and ship in personal or commercial apps.
-- **Comparisons**: see how Now In Code compares with other React Native motion libraries and design inspiration tools on [nowincode.com/compare](https://nowincode.com/compare?utm_source=github&utm_medium=readme).
+Cancel anytime: every piece you have downloaded stays yours to ship in personal or commercial apps.
+
+## Guides
+
+- [Guides hub](https://nowincode.com/guides?utm_source=github&utm_medium=readme): bottom sheets, onboarding and paywalls, Skia shaders, tab bars, swipe card stacks, data viz and plain web micro-interactions
+- [React Native UI components for Claude Code](https://nowincode.com/guides/claude-code-react-native-ui-components?utm_source=github&utm_medium=readme) · [Cursor MCP for React Native animations](https://nowincode.com/guides/cursor-mcp-react-native-animations?utm_source=github&utm_medium=readme) · [Remote MCP for React Native](https://nowincode.com/guides/mcp-server-react-native-ui-components?utm_source=github&utm_medium=readme)
 
 ## Credits and removal
 
-Every piece is inspired by a design shared publicly by its author, credited above and on each piece page. If one of them is yours and you want the credit updated or the piece removed, use the [removal form](https://nowincode.com/removal?utm_source=github&utm_medium=readme) or email support@nowincode.com. Removal requests are handled within 3 business days.
+Every piece is inspired by a design shared publicly by its author, credited above and on each piece page. If one of them is yours and you want the credit changed or the piece removed, use the [removal form](https://nowincode.com/removal?utm_source=github&utm_medium=readme) or email support@nowincode.com. Removal requests are handled within 3 business days.
 
 ## License
 

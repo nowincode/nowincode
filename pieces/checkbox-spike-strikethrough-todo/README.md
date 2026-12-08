@@ -6,11 +6,11 @@ Piece page: https://nowincode.com/library/checkbox-spike-strikethrough-todo?utm_
 
 ## React Native (Expo)
 
-Entry: `04_motion_todo_check_strike.tsx`
+Entry: `rn/04_motion_todo_check_strike.tsx`
 
 Install: `npx expo install expo-blur react-native-svg`
 
-Built for Expo SDK 54 (React Native 0.81, Reanimated 4.1, React Native Skia 2.2). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
+Built for Expo SDK 54 (React Native 0.81; this piece uses expo-blur 15.0, react-native-svg 15.12). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
 
 ## Web
 

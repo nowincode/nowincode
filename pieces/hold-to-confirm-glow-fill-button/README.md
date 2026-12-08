@@ -6,11 +6,11 @@ Piece page: https://nowincode.com/library/hold-to-confirm-glow-fill-button?utm_s
 
 ## React Native (Expo)
 
-Entry: `03_motion_hold_commit.tsx`
+Entry: `rn/03_motion_hold_commit.tsx`
 
 Install: `npx expo install @shopify/react-native-skia expo-haptics react-native-svg`
 
-Built for Expo SDK 54 (React Native 0.81, Reanimated 4.1, React Native Skia 2.2). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
+Built for Expo SDK 54 (React Native 0.81; this piece uses React Native Skia 2.2, expo-haptics 15.0, react-native-svg 15.12). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
 
 ## Web
 

@@ -6,11 +6,11 @@ Piece page: https://nowincode.com/library/ai-image-generate-and-dust-disintegrat
 
 ## React Native (Expo)
 
-Entry: `15_motion_dust_delete.tsx`
+Entry: `rn/15_motion_dust_delete.tsx`
 
-Install: `npx expo install @shopify/react-native-skia react-native-reanimated`
+Install: `npx expo install @shopify/react-native-skia react-native-reanimated react-native-worklets`
 
-Built for Expo SDK 54 (React Native 0.81, Reanimated 4.1, React Native Skia 2.2). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
+Built for Expo SDK 54 (React Native 0.81; this piece uses React Native Skia 2.2, Reanimated 4.1, Worklets 0.5). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
 
 ## Web
 

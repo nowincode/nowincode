@@ -6,11 +6,11 @@ Piece page: https://nowincode.com/library/check-off-task-reorder-list?utm_source
 
 ## React Native (Expo)
 
-Entry: `09_motion_task_interaction.tsx`
+Entry: `rn/09_motion_task_interaction.tsx`
 
 Install: `npx expo install react-native-svg`
 
-Built for Expo SDK 54 (React Native 0.81, Reanimated 4.1, React Native Skia 2.2). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
+Built for Expo SDK 54 (React Native 0.81; this piece uses react-native-svg 15.12). In an SDK 54 project `npx expo install` picks matching versions. Newer SDKs are not verified yet.
 
 ## Web
 
