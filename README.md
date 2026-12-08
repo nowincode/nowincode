@@ -216,8 +216,8 @@ The site has 366 pieces, 81 of them free with a free account. The rest are on [n
 | Plan | Price | What's included |
 |---|---|---|
 | **Free** | $0 | The 10 MIT pieces in this repo, plus 71 more free pieces on the site |
-| **Monthly** | $19 / month | All 366 pieces, agent prompts, CLI and MCP; up to 10 new pieces a day |
-| **Quarterly** | $45 / 3 months | Same access, up to 20 new pieces a day |
+| **Monthly** | $15 / month | All 366 pieces, agent prompts, CLI and MCP; up to 10 new pieces a day |
+| **Quarterly** | $39 / 3 months | Same access, up to 20 new pieces a day |
 | **Yearly** | $129 / year | Same access, up to 30 new pieces a day |
 | **Lifetime** | $249 once, limited to 100 seats | All current and future pieces, up to 30 new pieces a day |
 | **Piece packs** | 3 for $9 · 12 for $29 · 100 for $99 | Pay once and unlock single pieces; unused pieces never expire |
